@@ -7,24 +7,24 @@ description: |
 # Database Skill
 
 ## Principios clave
-- Modelado relacional y normalizaci髇
+- Modelado relacional y normalizaci贸n
 - Integridad referencial y constraints
 - Nombres claros y consistentes para tablas/campos
-- Uso de claves primarias y for醤eas
+- Uso de claves primarias y for谩neas
 - Migraciones versionadas (Flyway, Liquibase, Diesel, SQLx, Prisma)
-- SQL seguro (evitar inyecciones, usar par醡etros)
-- 蚽dices y optimizaci髇 de consultas
-- Backups y recuperaci髇
+- SQL seguro (evitar inyecciones, usar par谩metros)
+- 脥ndices y optimizaci贸n de consultas
+- Backups y recuperaci贸n
 - Testing de queries y migraciones
-- Integraci髇 con ORM o acceso directo
+- Integraci贸n con ORM o acceso directo
 
 ## Ejemplo de checklist
 - [ ] Todas las tablas tienen clave primaria
 - [ ] Constraints de integridad definidos
-- [ ] Queries usan par醡etros, no concatenaci髇
+- [ ] Queries usan par谩metros, no concatenaci贸n
 - [ ] Migraciones versionadas y probadas
-- [ ] 蚽dices en campos de b鷖queda frecuente
-- [ ] Pruebas de rendimiento para consultas cr韙icas
+- [ ] 脥ndices en campos de b煤squeda frecuente
+- [ ] Pruebas de rendimiento para consultas cr铆ticas
 
 ## Recursos
 - [SQL Style Guide](https://www.sqlstyle.guide/)

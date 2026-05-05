@@ -8,13 +8,13 @@ description: |
 
 ## Principios clave
 - CI/CD automatizado (GitHub Actions, GitLab CI, Azure Pipelines)
-- Infraestructura como código (IaC): Terraform, Ansible, Bicep
+- Infraestructura como cÃ³digo (IaC): Terraform, Ansible, Bicep
 - Despliegue automatizado y rollback
-- Monitorización y alertas (Prometheus, Grafana)
+- MonitorizaciÃ³n y alertas (Prometheus, Grafana)
 - Logging centralizado
-- Gestión de secretos y variables protegidas
+- GestiÃ³n de secretos y variables protegidas
 - Versionado y tagging
-- Pruebas automáticas en pipeline
+- Pruebas automÃ¡ticas en pipeline
 
 ## Ejemplo de pipeline
 - Build ? Test ? Lint ? Security Scan ? Deploy ? Notify

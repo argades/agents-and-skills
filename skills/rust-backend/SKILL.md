@@ -9,12 +9,12 @@ description: |
 ## Core Principles
 
 ### 1. Clean Architecture & SOLID
-- **Single Responsibility:** Cada m骴ulo/struct/fn debe tener un prop髎ito claro.
+- **Single Responsibility:** Cada m贸dulo/struct/fn debe tener un prop贸sito claro.
 - **Open/Closed:** Usa traits para extensibilidad.
 - **Liskov:** Implementaciones deben ser intercambiables.
-- **Interface Segregation:** Traits peque駉s y enfocados.
+- **Interface Segregation:** Traits peque帽os y enfocados.
 - **Dependency Inversion:** Depende de abstracciones, no implementaciones.
-- **Separaci髇 de capas:**
+- **Separaci贸n de capas:**
   - `domain/` (reglas de negocio)
   - `application/` (casos de uso)
   - `infrastructure/` (DB, web, IO)
@@ -22,7 +22,7 @@ description: |
 
 ### 2. Async/Await y Concurrencia
 - Usa `tokio` o `async-std` para servicios concurrentes.
-- Prefiere canales (`tokio::sync::mpsc`) para comunicaci髇 interna.
+- Prefiere canales (`tokio::sync::mpsc`) para comunicaci贸n interna.
 - Usa `Arc`, `Mutex`, `RwLock` para compartir estado.
 
 ```rust
@@ -75,7 +75,7 @@ fn get_user(id: u32) -> Result<User, ServiceError> {
 ```
 
 ### 5. Testing
-- **Unit:** Prueba l骻ica aislada.
+- **Unit:** Prueba l锟絞ica aislada.
 - **Integration:** Prueba endpoints, DB, servicios externos.
 - **Mocks:** Usa traits para inyectar dependencias.
 - **TDD:** Escribe tests antes de implementar.
@@ -113,7 +113,7 @@ async fn get_user(pool: &PgPool, id: i32) -> Result<User, sqlx::Error> {
 
 ### 8. Seguridad
 - Valida y sanitiza toda entrada.
-- Usa middlewares para autenticaci髇/autorizaci髇.
+- Usa middlewares para autenticaci贸n/autorizaci贸n.
 - Maneja secretos con variables de entorno.
 - Limita el acceso a recursos.
 
@@ -121,11 +121,11 @@ async fn get_user(pool: &PgPool, id: i32) -> Result<User, sqlx::Error> {
 - Profilea con `cargo flamegraph`, `tokio-console`.
 - Usa tipos eficientes (`SmallVec`, `HashMap` optimizado).
 - Minimiza locks y operaciones bloqueantes.
-- Usa cach閟 donde sea 鷗il.
+- Usa cach茅s donde sea 煤til.
 
 ### 10. Observabilidad
 - Logging estructurado (`tracing`, `log`)
-- M閠ricas (`prometheus`, `opentelemetry`)
+- M茅tricas (`prometheus`, `opentelemetry`)
 - Health checks y endpoints de status
 
 ## Project Structure Example
@@ -154,9 +154,9 @@ backend/
 ```
 
 ## Anti-Patterns to Avoid
-- L骻ica de negocio en controladores/API
+- L贸gica de negocio en controladores/API
 - Uso excesivo de unwrap/expect
-- Estado global mutable sin sincronizaci髇
+- Estado global mutable sin sincronizaci贸n
 - Ignorar errores
 - Acoplar infraestructura al dominio
 

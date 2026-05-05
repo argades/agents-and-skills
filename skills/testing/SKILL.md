@@ -7,17 +7,17 @@ description: |
 # Testing Skill
 
 ## Principios clave
-- Testing pir醡ide: unit ? integration ? E2E
+- Testing pir谩mide: unit ? integration ? E2E
 - TDD/BDD
-- Cobertura de c骴igo y m閠ricas
-- Automatizaci髇 en CI/CD
+- Cobertura de c贸digo y m茅tricas
+- Automatizaci贸n en CI/CD
 - Mocking y test doubles
-- Pruebas de regresi髇 y performance
+- Pruebas de regresi贸n y performance
 - Reportes claros y trazables
 
 ## Ejemplo de tipos de test
-- Unit: l骻ica aislada
-- Integration: interacci髇 entre m骴ulos/servicios
+- Unit: l贸gica aislada
+- Integration: interacci贸n entre m贸dulos/servicios
 - E2E: flujo completo usuario-sistema
 
 ## Recursos

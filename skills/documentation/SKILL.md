@@ -7,18 +7,18 @@ description: |
 # Documentation Skill
 
 ## Principios clave
-- Documentaci髇 clara, concisa y actualizada
+- Documentaci贸n clara, concisa y actualizada
 - Uso de Markdown, plantillas y diagramas (Mermaid)
 - Documentar APIs (OpenAPI/Swagger), endpoints y contratos
-- Gu韆s de onboarding y uso
+- Gu铆as de onboarding y uso
 - Changelogs y versionado
 - Diagramas de arquitectura y flujos
 - Ejemplos de uso y FAQ
 
 ## Ejemplo de secciones
-- Introducci髇
-- Instalaci髇 y configuraci髇
-- Uso b醩ico y avanzado
+- Introducci贸n
+- Instalaci贸n y configuraci贸n
+- Uso b谩sico y avanzado
 - API Reference
 - Arquitectura
 - FAQ

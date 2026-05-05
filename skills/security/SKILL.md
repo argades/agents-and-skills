@@ -7,22 +7,22 @@ description: |
 # Security Skill
 
 ## Principios clave
-- Validaci髇 y sanitizaci髇 de entradas
-- Autenticaci髇 y autorizaci髇 robusta
-- Gesti髇 segura de secretos y credenciales
+- Validaci贸n y sanitizaci贸n de entradas
+- Autenticaci贸n y autorizaci贸n robusta
+- Gesti贸n segura de secretos y credenciales
 - Uso de HTTPS y cifrado
 - Seguridad en dependencias (actualizaciones, CVEs)
 - Seguridad en CI/CD (escaneo, firmas, variables protegidas)
-- Threat modeling y revisi髇 de arquitectura
+- Threat modeling y revisi贸n de arquitectura
 - Checklist de seguridad para releases
 
 ## Ejemplo de checklist
-- [ ] Validaci髇 de entradas en todos los endpoints
-- [ ] Uso de HTTPS en producci髇
-- [ ] Variables sensibles fuera del c骴igo fuente
+- [ ] Validaci贸n de entradas en todos los endpoints
+- [ ] Uso de HTTPS en producci贸n
+- [ ] Variables sensibles fuera del c贸digo fuente
 - [ ] Dependencias libres de vulnerabilidades conocidas
 - [ ] Logs sin datos sensibles
-- [ ] Autenticaci髇 multifactor (si aplica)
+- [ ] Autenticaci贸n multifactor (si aplica)
 - [ ] Pruebas de seguridad automatizadas
 
 ## Recursos

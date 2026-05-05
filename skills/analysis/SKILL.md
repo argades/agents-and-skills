@@ -7,11 +7,11 @@ description: |
 # Analysis & Architecture Skill
 
 ## Principios clave
-- ElicitaciÛn y an·lisis de requisitos
+- Elicitaci√≥n y an√°lisis de requisitos
 - Modelado de dominio (UML, DDD)
 - Casos de uso y user stories
-- Diagramas de arquitectura (Mermaid, UML)
-- IdentificaciÛn de riesgos y dependencias
+- Diagramas de arquitectura (PlantUML, UML)
+- Identificaci√≥n de riesgos y dependencias
 - Trazabilidad de requisitos
 
 ## Ejemplo de entregables
@@ -23,4 +23,4 @@ description: |
 
 ## Recursos
 - [Domain-Driven Design](https://dddcommunity.org/)
-- [Mermaid Diagrams](https://mermaid-js.github.io/mermaid/#/)
+- [PlantUML](https://plantuml.com/)
